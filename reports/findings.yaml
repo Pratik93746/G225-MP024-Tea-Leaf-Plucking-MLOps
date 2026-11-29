@@ -1,0 +1,60 @@
+group_id: G225
+problem_id: MP024
+
+data_issues:
+  leaking_column:
+    present: true
+    column: kg_weighed_at_factory
+  unit_mixup:
+    present: true
+    column: rain_mm_week
+    group_value: River Side
+    factor: 0.1
+  sentinel_value:
+    present: true
+    column: worker_exp_yr
+    value: 9999
+    count: 40
+  duplicate_rows:
+    present: false
+    count: null
+  stuck_sensor:
+    present: false
+    column: null
+    start_date: null
+    end_date: null
+  target_typos:
+    present: true
+    count: 9
+  spelling_variants:
+    present: true
+    column: flush
+    true_levels: 3
+
+v1_best_candidate: ridge_poly2_a10
+v1_cv_mae: 1.334
+
+psi_all_columns:
+  worker_exp_yr: 0.0369
+  rain_mm_week: 0.0677
+  slope_deg: 0.0723
+  temp_c: 0.0437
+  bush_age_yr: 0.0186
+  hours_worked: 4.4842
+
+most_drifted_column: hours_worked
+most_drifted_psi: 4.4842
+
+v1_mae_by_section:
+  Lower Garden: 1.7307
+  River Side: 6.1429
+  Upper Garden: 1.7966
+
+worst_served_section: River Side
+
+v1_mae_later_overall: 3.7474
+v1_mae_eval_split: 3.9963
+v2_mae_eval_split: 3.9963
+improvement_pct: 0.0
+promotion_decision: keep_v1
+champion_version: v1

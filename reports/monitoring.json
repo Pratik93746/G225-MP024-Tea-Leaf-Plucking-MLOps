@@ -1,0 +1,30 @@
+{
+  "group_id": "G225",
+  "problem_id": "MP024",
+  "psi_all_columns": {
+    "worker_exp_yr": 0.0369,
+    "rain_mm_week": 0.0677,
+    "slope_deg": 0.0723,
+    "temp_c": 0.0437,
+    "bush_age_yr": 0.0186,
+    "hours_worked": 4.4842
+  },
+  "most_drifted_column": "hours_worked",
+  "most_drifted_psi": 4.4842,
+  "v1_mae_by_section": {
+    "Lower Garden": 1.7307,
+    "River Side": 6.1429,
+    "Upper Garden": 1.7966
+  },
+  "worst_served_section": "River Side",
+  "v1_mae_later_overall": 3.7474,
+  "later_train_rows": 210,
+  "later_eval_rows": 90,
+  "v1_mae_eval_split": 3.9963,
+  "v2_mae_eval_split": 3.9963,
+  "improvement_fraction": 0.0,
+  "improvement_pct": 0.0,
+  "promotion_decision": "keep_v1",
+  "champion_version": "v1",
+  "v2_champion_recipe": "ridge_poly2_a10"
+}
