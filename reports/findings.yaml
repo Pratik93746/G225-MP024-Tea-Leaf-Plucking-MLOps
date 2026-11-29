@@ -1,0 +1,57 @@
+# MP024 findings - filled in by `python -m mp024.findings` from our own code's output.
+# data_issues  <- src/mp024/data_checks.py   (reports/data_issues.json)
+# monitoring   <- src/mp024/monitoring.py    (reports/monitoring.json)
+# tracking     <- the MLflow registry in mlflow.db
+group_id: G225
+problem_id: MP024
+data_issues:
+  leaking_column:
+    present: true
+    column: kg_weighed_at_factory
+  unit_mixup:
+    present: true
+    column: rain_mm_week
+    group_value: River Side
+    factor: 0.1
+  sentinel_value:
+    present: true
+    column: worker_exp_yr
+    value: 9999
+    count: 40
+  duplicate_rows:
+    present: false
+    count: null
+  stuck_sensor:
+    present: false
+    column: null
+    start_date: null
+    end_date: null
+  target_typos:
+    present: true
+    count: 9
+  spelling_variants:
+    present: true
+    column: flush
+    true_levels: 3
+tracking:
+  experiment_name: mp024-tea-leaf-plucking
+  best_run_id: c43dbea817d14ee18f8031ee4bf08f1b
+  registered_model_name: mp024-kg-per-worker
+  champion_version: 2
+monitoring:
+  psi:
+    worker_exp_yr: 0.0348
+    rain_mm_week: 0.0694
+    slope_deg: 0.0836
+    temp_c: 0.0456
+    bush_age_yr: 0.0096
+    hours_worked: 6.4036
+  most_drifted_feature: hours_worked
+  mae_by_group:
+    Lower Garden: 1.353
+    River Side: 12.7999
+    Upper Garden: 1.3908
+  worst_served_group: River Side
+  mae_v1_on_check: 6.7213
+  mae_v2_on_check: 3.9963
+  decision: promote
