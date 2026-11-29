@@ -1,0 +1,35 @@
+{
+  "psi": {
+    "worker_exp_yr": 0.03475,
+    "rain_mm_week": 0.069448,
+    "slope_deg": 0.083583,
+    "temp_c": 0.045597,
+    "bush_age_yr": 0.009555,
+    "hours_worked": 6.403573
+  },
+  "most_drifted_feature": "hours_worked",
+  "mae_by_group": {
+    "Lower Garden": 1.352959,
+    "River Side": 12.799945,
+    "Upper Garden": 1.39078
+  },
+  "worst_served_group": "River Side",
+  "mae_v1_on_later_all_rows": 6.551715,
+  "mae_v1_on_check": 6.721317,
+  "mae_v2_on_check": 3.99634,
+  "improvement": 0.405423,
+  "required_improvement": 0.15,
+  "decision": "promote",
+  "champion_version": 2,
+  "v1_version": 1,
+  "v2_version": 2,
+  "v1_run_id": "c43dbea817d14ee18f8031ee4bf08f1b",
+  "v2_run_id": "5a2c947236fa44938fe7c15d95cad837",
+  "monitoring_run_id": "e9ab8f495f054a28acfbc8d4fbb688b9",
+  "check_rows": 90,
+  "v2_training_rows": 1210,
+  "check_window": [
+    "2026-08-16",
+    "2026-08-31"
+  ]
+}
